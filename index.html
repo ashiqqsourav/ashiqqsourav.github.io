@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Md. Ashiquzzaman Sourav · Django Backend Developer</title>
+  <meta name="description" content="Python and Django REST Framework developer from Bangladesh. REST APIs, SSLCommerz and bKash payment integration, and Pocket Universe, a 3D map of the universe.">
+  <meta property="og:title" content="Md. Ashiquzzaman Sourav · Django Backend Developer">
+  <meta property="og:description" content="REST APIs with Django REST Framework, payment integration (SSLCommerz, bKash), and a 3D universe app built with React Native and three.js.">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#070b14">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Home">AS<span>.</span></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-small">Hire me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="kicker">Python · Django · REST APIs</p>
+          <h1>Hi, I'm Ashiquzzaman.<br><span class="accent">I build reliable backends</span> for web and mobile apps.</h1>
+          <p class="lead">
+            Django REST Framework developer from Bangladesh. I design clean APIs, integrate
+            local payment gateways like SSLCommerz and bKash, and ship code with tests,
+            documentation and Docker.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#work">See my work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="facts">
+            <li><strong>B.Sc. CSE</strong><span>Daffodil International University, 2024</span></li>
+            <li><strong>Internship</strong><span>SSL Wireless, 2025</span></li>
+            <li><strong>Available</strong><span>for freelance projects</span></li>
+          </ul>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/img/pu-blackhole.webp" width="1440" height="900"
+               alt="Pocket Universe: a glowing black hole with jets, rendered in real time">
+          <figcaption>Black hole M87* in Pocket Universe, my 3D universe app</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <p class="kicker">Selected work</p>
+        <h2>Projects</h2>
+
+        <!-- Shop API -->
+        <article class="project">
+          <div class="project-media">
+            <img src="assets/img/shop-payments.webp" width="1280" height="769" loading="lazy"
+                 alt="Payment flow: start payment, customer pays, server verifies, order paid">
+            <div class="thumbs">
+              <img src="assets/img/shop-swagger.webp" width="1280" height="769" loading="lazy" alt="Swagger API documentation of the shop API">
+              <img src="assets/img/shop-tests.webp" width="1280" height="769" loading="lazy" alt="58 automated tests passing, Docker and PostgreSQL">
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="tag">Backend · Payments</p>
+            <h3>Online Shop API</h3>
+            <p>
+              A complete e-commerce backend: product catalogue, cart, orders and JWT login,
+              with SSLCommerz and bKash payments in sandbox mode. Every payment is verified
+              with the gateway on the server before an order is marked paid.
+            </p>
+            <ul class="ticks">
+              <li>Checkout in one database transaction, with row locks so two buyers can't buy the last item</li>
+              <li>SSLCommerz IPN with signature check and validation API; bKash tokenized checkout with execute and query</li>
+              <li>Amount mismatches, risk flags and duplicate callbacks handled safely</li>
+              <li>Swagger docs, 58 pytest tests, Docker with PostgreSQL</li>
+            </ul>
+            <p class="stack">Python · Django · Django REST Framework · PostgreSQL · Docker · pytest</p>
+            <div class="links">
+              <a class="btn btn-small" href="https://github.com/ashiqqsourav/django-shop-api" target="_blank" rel="noopener">View code on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- HR system -->
+        <article class="project project-flip">
+          <div class="project-media">
+            <img src="assets/img/hr-features.webp" width="1280" height="769" loading="lazy"
+                 alt="Features of the HR and project management system: payroll, attendance, leave, projects, chat and Telegram bot">
+          </div>
+          <div class="project-body">
+            <p class="tag">Backend · Real-time · Bots</p>
+            <h3>HR &amp; Project Management System</h3>
+            <p>
+              A full HR and project platform for a company: payroll, attendance, leave and
+              tasks, with a web app and a Telegram bot on top of the same Django backend.
+            </p>
+            <ul class="ticks">
+              <li>Role-based access for administrators and employees, with admin approval of new users</li>
+              <li>Monthly payroll with allowances and deductions, payslips and a dispute process</li>
+              <li>Real-time chat with Django Channels and scheduled jobs with Celery Beat</li>
+              <li>Telegram bot so employees can check their status and act on the go</li>
+            </ul>
+            <p class="stack">Django · DRF · Channels · Celery · Redis · MySQL · Docker · Nginx · python-telegram-bot</p>
+          </div>
+        </article>
+
+        <!-- EduPortal -->
+        <article class="project">
+          <div class="project-media">
+            <img src="assets/img/edu-teacher.webp" width="1200" height="500" loading="lazy"
+                 alt="EduPortal teacher dashboard with assignments and submissions">
+            <div class="thumbs">
+              <img src="assets/img/edu-review.webp" width="1200" height="500" loading="lazy" alt="EduPortal: teacher grading student submissions">
+              <img src="assets/img/edu-admin.webp" width="1200" height="500" loading="lazy" alt="EduPortal: admin user management">
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="tag">Backend · Role-based</p>
+            <h3>EduPortal</h3>
+            <p>
+              An assignment and submission system for schools and universities with three
+              roles: admins manage users, classes and subjects; teachers publish assignments
+              and grade them; students submit work and see their marks and feedback.
+            </p>
+            <ul class="ticks">
+              <li>Custom DRF permissions so each role sees and changes only what it should</li>
+              <li>Assignments scoped to classes and subjects, with draft and published states and deadlines</li>
+              <li>Grading with mark validation and written feedback</li>
+              <li>JWT login, PostgreSQL with SQLite fallback, and a single-page dashboard</li>
+            </ul>
+            <p class="stack">Python · Django 6 · Django REST Framework · JWT · PostgreSQL · JavaScript</p>
+          </div>
+        </article>
+
+        <!-- Pocket Universe -->
+        <article class="project project-flip">
+          <div class="project-media">
+            <img src="assets/img/pu-saturn.webp" width="1200" height="750" loading="lazy"
+                 alt="Pocket Universe showing Saturn up close with an info card">
+            <div class="thumbs">
+              <img src="assets/img/pu-andromeda.webp" width="1200" height="750" loading="lazy" alt="The Andromeda Galaxy in Pocket Universe">
+              <img src="assets/img/pu-horsehead.webp" width="1200" height="750" loading="lazy" alt="The Horsehead Nebula in Pocket Universe">
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="tag">Mobile · 3D · In development</p>
+            <h3>Pocket Universe</h3>
+            <p>
+              A 3D map of the whole universe, from a 340 m asteroid to the edge of the
+              observable universe, in one continuous zoom with no loading screens.
+              Built with Expo, React Native and three.js.
+            </p>
+            <ul class="ticks">
+              <li>11,000+ searchable objects, including about 55,000 real stars and real exoplanets from public catalogues</li>
+              <li>Real-time black holes with jets, nebulae, galaxies and the cosmic web</li>
+              <li>Travel modes up to real light speed, guided tours and info cards with credited telescope photos</li>
+              <li>Phone-first interface, fully translated into Bangla, and custom universes you can build yourself</li>
+            </ul>
+            <p class="stack">TypeScript · React Native · Expo · three.js · react-three-fiber · Python data pipelines</p>
+            <div class="links">
+              <img class="phone" src="assets/img/pu-phone.webp" width="390" height="844" loading="lazy" alt="Pocket Universe on a phone screen">
+              <p class="muted">Runs on the web today; the phone app is in progress. The code is private for now.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-alt" id="services">
+      <div class="wrap">
+        <p class="kicker">What I can do for you</p>
+        <h2>Services</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="icon" aria-hidden="true">{ }</div>
+            <h3>REST APIs with Django</h3>
+            <p>Clean, documented APIs for your website or mobile app: authentication, database design, filtering, admin panel and Swagger docs.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">৳</div>
+            <h3>Payment integration</h3>
+            <p>SSLCommerz and bKash in your Django project: payment start, callbacks and IPN, and server-side verification before an order is marked paid.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">✓</div>
+            <h3>Tests, Docker, fixes</h3>
+            <p>Automated tests, Docker setup and clear READMEs, or fixing and improving an existing Django backend.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <p class="kicker">About me</p>
+          <h2>Backend first, curious about everything</h2>
+          <p>
+            I'm Md. Ashiquzzaman Sourav, a Python and Django developer from Bangladesh. I
+            graduated in Computer Science and Engineering from Daffodil International
+            University in 2024 and did my internship at SSL Wireless in 2025, the company
+            behind the SSLCommerz payment gateway.
+          </p>
+          <p>
+            I like code that is easy to read and hard to break: clear structure, tests for
+            the tricky parts, and documentation the next developer actually reads. Outside
+            backend work I build Pocket Universe, which taught me a lot about performance,
+            3D graphics and mobile interfaces.
+          </p>
+        </div>
+        <div class="skills">
+          <h3>Skills</h3>
+          <div class="skill-group"><span class="label">Backend</span>
+            <span class="chip">Python</span><span class="chip">Django</span><span class="chip">Django REST Framework</span><span class="chip">REST APIs</span><span class="chip">JWT</span></div>
+          <div class="skill-group"><span class="label">Data</span>
+            <span class="chip">PostgreSQL</span><span class="chip">SQLite</span><span class="chip">Supabase (learning)</span></div>
+          <div class="skill-group"><span class="label">Payments</span>
+            <span class="chip">SSLCommerz</span><span class="chip">bKash</span></div>
+          <div class="skill-group"><span class="label">Tools</span>
+            <span class="chip">Docker</span><span class="chip">Git & GitHub</span><span class="chip">pytest</span></div>
+          <div class="skill-group"><span class="label">Frontend & 3D</span>
+            <span class="chip">TypeScript</span><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">three.js</span><span class="chip">WebGL</span></div>
+          <div class="skill-group"><span class="label">Languages</span>
+            <span class="chip">Bangla (native)</span><span class="chip">English</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="wrap contact">
+        <p class="kicker">Contact</p>
+        <h2>Have a project in mind?</h2>
+        <p class="lead">Tell me what you're building. I usually reply within a day.</p>
+        <div class="hero-actions center">
+          <a class="btn" href="https://www.fiverr.com/ashiqu_zaman" target="_blank" rel="noopener">Hire me on Fiverr</a>
+          <a class="btn btn-ghost" href="https://github.com/ashiqqsourav" target="_blank" rel="noopener">GitHub</a>
+          <!-- Add more when ready, e.g.:
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/YOUR-NAME/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="mailto:YOUR-EMAIL">Email</a>
+          -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Md. Ashiquzzaman Sourav</p>
+      <p class="muted small">
+        SSLCommerz and bKash are trademarks of their respective owners; I am an independent
+        developer, not affiliated with them. Photos inside Pocket Universe info cards are
+        credited to their sources (NASA, ESA, Event Horizon Telescope) as shown.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>

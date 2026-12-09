@@ -126,6 +126,16 @@ p { margin: 0 0 1em; }
 /* About */
 .about-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; }
 .about-grid p { color: #c3d0de; }
+.about-head { display: flex; align-items: center; gap: 24px; margin-bottom: 18px; }
+.about-head h2 { margin-bottom: 0; }
+.portrait {
+  width: 132px; height: 132px; flex: none; border-radius: 50%; object-fit: cover;
+  border: 3px solid var(--accent); box-shadow: 0 0 0 6px rgba(95, 211, 164, 0.12), 0 18px 40px rgba(0, 0, 0, 0.5);
+}
+@media (max-width: 520px) {
+  .about-head { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .portrait { width: 112px; height: 112px; }
+}
 .skills { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
 .skill-group { margin-bottom: 14px; }
 .skill-group .label { display: block; font-size: 0.78rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; }

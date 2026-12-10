@@ -123,23 +123,29 @@
         <!-- HR system -->
         <article class="project project-flip">
           <div class="project-media">
-            <img src="assets/img/hr-features.webp" width="1280" height="769" loading="lazy"
-                 alt="Features of the HR and project management system: payroll, attendance, leave, projects, chat and Telegram bot">
+            <img src="assets/img/hr-dashboard.webp" width="1280" height="769" loading="lazy"
+                 alt="Admin dashboard of Workspace Wizard: employees, attendance today, leave to review and active projects">
+            <div class="thumbs thumbs-3">
+              <img src="assets/img/hr-project.webp" width="1280" height="769" loading="lazy" alt="Project page with progress, team, task list and an add-task form">
+              <img src="assets/img/hr-employee.webp" width="1280" height="769" loading="lazy" alt="Employee dashboard with check-in time, open tasks, last payslip and notifications">
+              <img src="assets/img/hr-telegram.webp" width="1280" height="769" loading="lazy" alt="Telegram bot: an employee checks in and finishes a task, an admin approves leave with one tap">
+            </div>
           </div>
           <div class="project-body">
             <p class="tag">Backend · Real-time · Bots</p>
-            <h3>HR &amp; Project Management System</h3>
+            <h3>Workspace Wizard: HR &amp; Project Management</h3>
             <p>
-              A full HR and project platform for a company: payroll, attendance, leave and
-              tasks, with a web app and a Telegram bot on top of the same Django backend.
+              An HR and project platform for a company: payroll, attendance, leave, projects
+              and tasks, with a web app and a Telegram bot on top of the same Django REST backend.
             </p>
             <ul class="ticks">
-              <li>Role-based access for administrators and employees, with admin approval of new users</li>
-              <li>Monthly payroll with allowances and deductions, payslips and a dispute process</li>
-              <li>Real-time chat with Django Channels and scheduled jobs with Celery Beat</li>
-              <li>Telegram bot so employees can check their status and act on the go</li>
+              <li>Separate admin and employee areas; new accounts wait for admin approval</li>
+              <li>Monthly payroll with allowances and deductions, PDF payslips and a dispute process</li>
+              <li>Projects with teams, deadlines and progress; tasks past their deadline are flagged automatically</li>
+              <li>Telegram bot: check in and out, finish tasks, ask for leave, see payslips; admins approve leave with a button</li>
+              <li>Real-time chat with Django Channels, scheduled jobs with Celery Beat, 56 automated tests</li>
             </ul>
-            <p class="stack">Django · DRF · Channels · Celery · Redis · MySQL · Docker · Nginx · python-telegram-bot</p>
+            <p class="stack">Django · DRF · JWT · Channels · Celery · Redis · MySQL · Docker · Nginx · python-telegram-bot</p>
           </div>
         </article>
 
